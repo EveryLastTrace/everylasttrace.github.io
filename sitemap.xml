@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://everylasttrace.github.io/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://everylasttrace.github.io/fraser-bohm-trial/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/hKx3PgFKbs0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fraser Bohm Trial: 104 MPH on Malibu PCH — Accident or Implied Malice?</video:title>
+      <video:description>In People v. Fraser Michael Bohm (Case No. LAVLA100189-01) at Van Nuys Courthouse West before Judge Thomas Rubinson, defense attorney Alan Jackson and Deputy DA Nathan Bartos clash over whether the October 17, 2023 Malibu Pacific Coast Highway crash that killed four Pepperdine University seniors constitutes second-degree implied malice murder or vehicular manslaughter. Built from 26 verbatim courtroom recordings, this 4K forensic documentary examines 0.00% BAC breath and blood toxicology, 5-second BMW M5 EDR black-box telemetry climbing from 93 to 104 MPH, the court-ordered Apple iOS extraction proving Bohm&#x27;s iPhone stayed locked for 14m 07s against eyewitness Victor Calandra&#x27;s texting claim, 179 prior PCH curve crashes with zero prior deaths, Exhibits MM-1 to MM-7 documenting the wiped bloodstain on a 12-lb Whip-It! MAX cylinder, Judge Rubinson&#x27;s December 2026 nitrous oxide gag order, and the January 25, 2027 jury selection schedule.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/hKx3PgFKbs0</video:player_loc>
+      <video:duration>2301</video:duration>
+      <video:publication_date>2026-12-26T23:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+      <video:uploader info="https://www.youtube.com/@EveryLastTrace">Every Last Trace</video:uploader>
+      <video:tag>Fraser Bohm</video:tag>
+      <video:tag>Fraser Bohm trial</video:tag>
+      <video:tag>People v Fraser Michael Bohm</video:tag>
+      <video:tag>Malibu PCH</video:tag>
+      <video:tag>implied malice</video:tag>
+      <video:tag>Alan Jackson</video:tag>
+      <video:tag>LAVLA100189-01</video:tag>
+      <video:tag>Every Last Trace</video:tag>
+    </video:video>
+  </url>
+</urlset>
